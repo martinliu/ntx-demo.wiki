@@ -17,3 +17,10 @@ SSH to a CVM or cluster IP address:
 ssh nutanix@<cvm_or_cluster_ip_address>
 
 Login as normal, then start nuclei:
+
+vm.get CloudInitForCalm include_vmdisk_paths=1
+
+SSH PC_VM  -- nuclei
+
+image.create name=CentOS7-Template image_type=DISK_IMAGE source_uri=nfs://10.120.100.30/NTNX-Container/.acropolis/vmdisk/295b45d0-b8ba-4d52-97ef-54cc5b885af7
+
